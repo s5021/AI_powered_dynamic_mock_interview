@@ -58,11 +58,9 @@ streamlit run app.py
 5. Get your performance report
 
 ## Demo
-[Add link to your deployed app here]
+https://s5021-ai-powered-dynamic-mock-interview-app-9mvish.streamlit.app/
 
 ## Author
 **Soni**
-- LinkedIn: [Your LinkedIn]
-- Portfolio: [Your Portfolio]
-- GitHub: [Your GitHub]
+- LinkedIn: https://www.linkedin.com/in/soni-72780a2a6/
 
